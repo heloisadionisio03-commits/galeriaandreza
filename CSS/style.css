@@ -1,0 +1,85 @@
+/* Remove margens padrão da página */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo rosa e fonte da página */
+body{
+    background-color: #ffc0cb;
+    font-family: Arial, sans-serif;
+}
+
+/* Título principal da galeria */
+.titulo-principal{
+    text-align: center;
+    color: white;
+    background-color: #ff69b4;
+    font-size: 45px;
+    padding: 20px;
+    border-radius: 15px;
+    width: fit-content;
+    margin: 20px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Organiza os cards da galeria sem quebrar */
+.galeria-fotos{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Cada card ocupa cerca de 30% da largura da tela */
+.card-galeria{
+    width: 30%;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.card-galeria:hover{
+    transform: scale(1.03);
+}
+
+/* Faz a imagem preencher o card */
+.card-galeria img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Título de cada destino */
+.legenda-foto{
+    margin-top: 15px;
+    color: #c2185b;
+    font-size: 22px;
+}
+
+/* Descrição dos destinos */
+.card-galeria p{
+    margin: 10px 0 15px;
+    color: #555;
+    font-size: 16px;
+}
+
+/* Em celulares, os cards ficam um abaixo do outro */
+@media (max-width: 768px){
+
+    .card-galeria{
+        width: 95%;
+    }
+
+    .titulo-principal{
+        font-size: 32px;
+        width: 90%;
+    }
+
+}
